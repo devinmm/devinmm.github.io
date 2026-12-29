@@ -2,7 +2,7 @@
 title: "From one person to ten: growing an IT team"
 date: 2026-12-29T09:00:00-06:00
 draft: false
-tags: ["leadership", "it-management", "hiring", "service-desk"]
+tags: ["Leadership", "IT Management", "Hiring", "Service Desk"]
 categories: ["professional development"]
 summary: "I joined as a one person IT department. This is how it became a team of ten, and what I'd pass along to someone starting where I did."
 ShowToc: false
