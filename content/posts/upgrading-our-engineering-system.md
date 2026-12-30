@@ -1,6 +1,6 @@
 ---
 title: "Upgrading a system our engineers use every day"
-date: 2027-01-05T09:00:00-06:00
+date: 2027-01-05T08:00:00-06:00
 draft: false
 tags: ["Project Management", "Infrastructure", "IT Management", "Budgeting"]
 categories: ["professional development"]
